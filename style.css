@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --cor-primaria: #FFFFFF;
+    --cor-botao-primario: #167BF7;
+    --cor-secundaria: #C0C0C0;
+    --cor-terciaria: #F9F9F9;
+    --fonte-primaria: 'Inter', sans-serif;
+    --cor-fundo: #00030C;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: var(--cor-fundo);
+    color: var(--cor-primaria);
+}
+
+.hero {
+    background-image: url("./assets/Background.png");
+    background-repeat: no-repeat;
+    background-size: contain;
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+.hero-content {
+    margin-left: 5%;
+    width: 588px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    font-family: var(--fonte-primaria);
+    font-size: 1.1rem;
+}
+
+h1 {
+    margin-bottom: 22px;
+}
+
+.hero-content img {
+    width: 60%;
+    margin-bottom: 54px;
+}
+
+.cta.primario {
+    background-color: var(--cor-botao-primario);
+    margin-bottom: 16px;
+    
+}
+
+.cta.secundario {
+    background-color: none;
+    border: solid var(--cor-primaria) 1px;
+    
+}
+
+.cta {
+    font-size: 1rem;
+    font-weight: 200;
+    color: var(--cor-primaria);
+    width: 512px;
+    height: 56px;
+    padding: auto;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.texto-legal {
+    font-weight: 100;
+    font-size: 0.75rem;
+    margin-top: 10px;
+}
+
+.beneficios {
+    margin-top: 20px;
+    margin-left: 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    font-family: var(--fonte-primaria);
+    gap: 70px;
+}
+
+h2 {
+    font-size: 2rem;
+
+}
+
+.beneficios-texto {
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    margin-left: 80px;
+    gap: 8px;
+
+}
+
+.beneficios-texto p {
+    font-weight: 200;
+    font-size: 1rem;
+    color: var(--cor-secundaria);
+}
+
+.beneficios-right-side {
+    margin: 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: left;
+    font-family: var(--fonte-primaria);
+    gap: 70px;    
+}
+
+.beneficios-right-side > .beneficios-texto > a {
+    background-color: var(--cor-botao-primario);
+    font-size: 1rem;
+    font-weight: 200;
+    color: var(--cor-primaria);
+    width: 163px;
+    height: 56px;
+    padding: auto;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 16px;
+}
+
+.devices {
+    margin-top: 200px;
+    font-family: var(--fonte-primaria);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.devices h3 {
+    font-size: 2rem;
+}
+
+.devices-icon {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 69px;
+    margin-top: 40px;
+}
+
+.devices-icon-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+footer {
+    margin-top: 145px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.links-footer {
+    font-size: 1rem;
+    font-family: var(--fonte-primaria);
+    font-weight: 200;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
+.copyright-endereco {
+    font-family: var(--fonte-primaria);
+    color: var(--cor-secundaria);
+    font-size: 0.9rem;
+    font-weight: 100;
+    text-align: center;
+    margin-top: 24px;
+    margin-bottom: 99px;
+    width: 70%;
+}
